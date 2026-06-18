@@ -21,7 +21,6 @@
     html[lang="ar"] .challenge-card{border-left:none;border-right:3px solid var(--blue)}
     html[lang="ar"] .callout{border-left:none;border-right:4px solid var(--blue);border-radius:8px 0 0 8px}
     html[lang="ar"] .sec-sub{margin-right:0}
-
     /* LANG TOGGLE */
     .lang-toggle{
       display:flex;align-items:center;background:#f1f5f9;border-radius:100px;
@@ -33,7 +32,6 @@
       letter-spacing:.03em;
     }
     .lang-btn.active{background:white;color:var(--blue);box-shadow:0 1px 3px rgba(0,0,0,0.12)}
-
     /* NAV */
     nav{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(255,255,255,0.95);
       backdrop-filter:blur(12px);border-bottom:1px solid var(--border);
@@ -44,7 +42,6 @@
     .nav-links{display:flex;gap:2rem;list-style:none}
     .nav-links a{text-decoration:none;color:var(--muted);font-size:0.88rem;font-weight:500;transition:color .2s}
     .nav-links a:hover{color:var(--blue)}
-
     /* HERO */
     .hero{min-height:100vh;background:linear-gradient(135deg,#0f172a 0%,#1b2f50 50%,#1a3a6b 100%);
       display:flex;align-items:center;padding:100px 2rem 60px;position:relative;overflow:hidden}
@@ -77,7 +74,6 @@
     .hero-stats{display:flex;gap:2.5rem;margin-top:2.5rem;flex-wrap:wrap}
     .hero-stat .num{font-size:1.6rem;font-weight:800;color:white}
     .hero-stat .lbl{font-size:0.7rem;color:#64748b;text-transform:uppercase;letter-spacing:.06em;margin-top:.1rem}
-
     /* SECTIONS */
     section{padding:80px 2rem}
     .container{max-width:1100px;margin:0 auto}
@@ -87,7 +83,6 @@
     .sec-sub{color:var(--muted);font-size:.94rem;max-width:580px;line-height:1.7}
     .sec-head{margin-bottom:3rem}
     .divider{height:1px;background:var(--border);margin:2.5rem 0}
-
     /* ABOUT */
     #about{background:white}
     .about-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:4rem;align-items:start;margin-top:3rem}
@@ -109,7 +104,6 @@
     .skill-tags{display:flex;flex-wrap:wrap;gap:.38rem}
     .stag{background:white;border:1px solid var(--border);color:var(--mid);
       font-size:.75rem;font-weight:500;padding:.2rem .58rem;border-radius:6px}
-
     /* PROJECT */
     #project{background:var(--light)}
     .project-card{background:white;border:1px solid var(--border);border-radius:16px;overflow:hidden;margin-top:2.5rem}
@@ -155,7 +149,6 @@
     .result-item{text-align:center}
     .result-item .big{font-size:1.7rem;font-weight:800;color:var(--blue)}
     .result-item p{font-size:.75rem;color:var(--muted);margin-top:.2rem;line-height:1.4}
-
     /* CONTACT */
     #contact{background:linear-gradient(135deg,#0f172a,#1b2f50);text-align:center}
     #contact .sec-label{color:#60a5fa}
@@ -166,9 +159,7 @@
       border-radius:8px;font-weight:600;font-size:.88rem;text-decoration:none;
       border:1.5px solid rgba(255,255,255,0.2);color:white;transition:all .2s}
     .contact-link:hover{background:rgba(255,255,255,0.1);border-color:rgba(255,255,255,0.4)}
-
     footer{background:#070e1a;color:#334155;text-align:center;padding:1.3rem;font-size:.78rem}
-
     /* Arabic overrides for hero stats label */
     html[lang="ar"] .hero-stat .lbl{letter-spacing:0}
     html[lang="ar"] .sec-label{letter-spacing:0}
@@ -177,7 +168,6 @@
   </style>
 </head>
 <body>
-
 <!-- NAV -->
 <nav>
   <a href="#" class="nav-logo">Ali <span>Alramadan</span></a>
@@ -186,6 +176,7 @@
       <li><a href="#about" data-en="About" data-ar="نبذة">About</a></li>
       <li><a href="#project" data-en="Project" data-ar="المشروع">Project</a></li>
       <li><a href="#contact" data-en="Contact" data-ar="التواصل">Contact</a></li>
+      <li><a href="https://www.linkedin.com/in/aliramadaan/" target="_blank" class="nav-link">LinkedIn</a></li>
     </ul>
     <div class="lang-toggle">
       <button class="lang-btn active" id="btn-en" onclick="setLang('en')">EN</button>
@@ -193,7 +184,6 @@
     </div>
   </div>
 </nav>
-
 <!-- HERO -->
 <section class="hero">
   <div class="hero-inner">
@@ -205,9 +195,6 @@
          data-ar="ربط البيانات التشغيلية الخام بالقرارات التي تدفع الأعمال للأمام. المحور دائماً هو صياغة السؤال الصحيح أولاً — ثم هيكلة البيانات للإجابة عنه.">
         Bridging the gap between raw operational data and decisions that move the business forward. The focus is always on asking the right question first — then structuring the data to answer it.
       </p>
-      <div class="hero-ctas">
-        <a href="#project" class="btn btn-primary" data-en="View Project" data-ar="عرض المشروع">View Project</a>
-        <a href="https://www.linkedin.com/in/aliramadaan/" target="_blank" class="btn btn-outline">LinkedIn ↗</a>
       </div>
       <div class="hero-stats">
         <div class="hero-stat"><div class="num">SAR 12M+</div><div class="lbl" data-en="AR Recovered" data-ar="ذمم محصّلة">AR Recovered</div></div>
@@ -223,7 +210,6 @@
     </div>
   </div>
 </section>
-
 <!-- ABOUT -->
 <section id="about">
   <div class="container">
@@ -246,6 +232,24 @@
           data-ar="الآلة الحاسبة لا تصنع مديراً مالياً، وأداة الذكاء الاصطناعي لا تصنع محلل بيانات. <em>القيمة الحقيقية في معرفة السؤال الصحيح الذي يجب طرحه، والبيانات الملائمة لاستخدامها، وكيفية هيكلتها ودمجها، وما تعنيه النتائج للأعمال.</em> الأدوات — بما فيها الذكاء الاصطناعي — تُستخدم هنا لتقليص وقت التنفيذ، لا لاستبدال التفكير.">
           A calculator does not make someone a finance manager. Likewise, an AI tool does not make someone a data analyst. <em>The value is in knowing what question to ask, which data to use, how to structure and join it, and what the output means for the business.</em> Tools — including AI — are used here to reduce execution time, not to replace the thinking.
         </div>
+
+        <div class="ai-approach-block">
+          <h3 class="ai-approach-title"
+            data-en="How AI Is Used Here: Task-First, Not Result-First"
+            data-ar="كيف يُستخدم الذكاء الاصطناعي هنا: المهمة أولاً، لا النتيجة أولاً">
+            How AI Is Used Here: Task-First, Not Result-First
+          </h3>
+          <p
+            data-en="The common mistake when using AI is a <strong>result-first</strong> approach: you describe the outcome you want, let the AI figure out the structure, logic, and execution — and hope the output is correct. It rarely is. When the AI defines the thinking, the flaws are invisible until something breaks."
+            data-ar="الخطأ الشائع عند استخدام الذكاء الاصطناعي هو نهج <strong>النتيجة أولاً</strong>: تصف النتيجة التي تريدها، وتترك للذكاء الاصطناعي مهمة تحديد الهيكل والمنطق والتنفيذ — وتأمل أن يكون الناتج صحيحاً. نادراً ما يكون كذلك. حين يتولى الذكاء الاصطناعي التفكير، تظل العيوب مخفية حتى يحدث خطأ ما.">
+            The common mistake when using AI is a <strong>result-first</strong> approach: you describe the outcome you want, let the AI figure out the structure, logic, and execution — and hope the output is correct. It rarely is. When the AI defines the thinking, the flaws are invisible until something breaks.
+          </p>
+          <p
+            data-en="This project used a <strong>task-first</strong> approach instead. Every piece of logic was defined first — what each metric measures, how it should be calculated, what the output structure should look like, and why. Claude AI was brought in only to execute those defined tasks: writing the code, applying the formatting, generating the translation. The thinking stayed human. The AI reduced the time it would have taken to implement it."
+            data-ar="بدلاً من ذلك، اعتمد هذا المشروع على نهج <strong>المهمة أولاً</strong>. كل جزء من المنطق حُدِّد مسبقاً — ماذا يقيس كل مؤشر، وكيف يُحسب، وكيف يجب أن يبدو هيكل الناتج، ولماذا. لم يُستدعَ كلود للذكاء الاصطناعي إلا لتنفيذ تلك المهام المحددة: كتابة الكود، وتطبيق التنسيق، وتوليد الترجمة. التفكير بقي بشرياً. الذكاء الاصطناعي أسهم في تقليص الوقت اللازم للتنفيذ.">
+            This project used a <strong>task-first</strong> approach instead. Every piece of logic was defined first — what each metric measures, how it should be calculated, what the output structure should look like, and why. Claude AI was brought in only to execute those defined tasks: writing the code, applying the formatting, generating the translation. The thinking stayed human. The AI reduced the time it would have taken to implement it.
+          </p>
+        </div>
         <p data-en="Earlier work in corporate banking built a foundation in credit analysis and structured documentation — including collaborating with IT to automate a workflow system from scratch. At a medical products company, data mining across aged receivable records identified collection patterns that led to <strong>recovering SAR 12 million+</strong> in overdue balances."
            data-ar="أرست الخبرة السابقة في المصرفية للشركات قاعدة متينة في التحليل الائتماني وإعداد الوثائق المنظمة — بما في ذلك التعاون مع فريق تقنية المعلومات لأتمتة نظام سير العمل من الصفر. وفي شركة متخصصة بالمنتجات الطبية، كشف التنقيب في البيانات عبر سجلات الذمم المدينة المتقادمة عن أنماط التحصيل، مما أفضى إلى <strong>استرداد أكثر من 12 مليون ريال</strong> من الأرصدة المتأخرة.">
           Earlier work in corporate banking built a foundation in credit analysis and structured documentation — including collaborating with IT to automate a workflow system from scratch. At a medical products company, data mining across aged receivable records identified collection patterns that led to <strong>recovering SAR 12 million+</strong> in overdue balances.
@@ -265,7 +269,6 @@
           <span class="tag tag-gray" data-en="Canadian Securities" data-ar="الأوراق المالية الكندية">Canadian Securities</span>
         </div>
       </div>
-
       <div class="skills-cols">
         <div class="skill-box">
           <h4 data-en="Analytics" data-ar="التحليل">Analytics</h4>
@@ -321,7 +324,6 @@
     </div>
   </div>
 </section>
-
 <!-- PROJECT -->
 <section id="project">
   <div class="container">
@@ -332,7 +334,6 @@
         A descriptive analytics project — understanding what has already happened in AR, then turning that picture into structured reports that support collections decisions and process improvements.
       </div>
     </div>
-
     <div class="project-card">
       <div class="project-banner">
         <h3 data-en="The Problem: Four Data Sources, No Clean Join Key" data-ar="التحدي: أربعة مصادر بيانات بلا مفتاح ربط موحّد">The Problem: Four Data Sources, No Clean Join Key</h3>
@@ -349,7 +350,6 @@
           <span>Claude AI</span>
         </div>
       </div>
-
       <div class="project-body">
         <div class="subsec" data-en="Data Engineering — The Work Before the Reports" data-ar="هندسة البيانات — العمل قبل التقارير">Data Engineering — The Work Before the Reports</div>
         <div class="challenge-grid">
@@ -402,7 +402,6 @@
             <div class="sol" data-en="→ Infer from invoice history: most frequent salesperson per customer — frequency-ranked aggregation per group." data-ar="→ الاستنتاج من سجل الفواتير: أكثر مندوب تكراراً لكل عميل — تجميع مرتب حسب التكرار.">→ Infer from invoice history: most frequent salesperson per customer — frequency-ranked aggregation per group.</div>
           </div>
         </div>
-
         <div class="divider"></div>
         <div class="subsec" data-en="Analytical Output — 7 Report Types from One Upload" data-ar="المخرجات التحليلية — 7 أنواع تقارير من رفع واحد">Analytical Output — 7 Report Types from One Upload</div>
         <div class="reports-row">
@@ -414,7 +413,6 @@
           <div class="report-tile"><div class="ico">⭐</div><h4 data-en="Customer Scorecard" data-ar="بطاقة أداء العملاء">Customer Scorecard</h4><p data-en="5-KPI weighted risk rating" data-ar="تقييم مخاطر بـ 5 مؤشرات موزونة">5-KPI weighted risk rating</p><span class="new-badge" data-en="New" data-ar="جديد">New</span></div>
           <div class="report-tile"><div class="ico">🏆</div><h4 data-en="SP Scorecard" data-ar="بطاقة أداء المندوبين">SP Scorecard</h4><p data-en="4-KPI weighted performance score" data-ar="تقييم أداء بـ 4 مؤشرات موزونة">4-KPI weighted performance score</p><span class="new-badge" data-en="New" data-ar="جديد">New</span></div>
         </div>
-
         <div class="divider"></div>
         <div class="subsec" data-en="Customer Risk Scorecard — Weighted KPI Model" data-ar="بطاقة مخاطر العملاء — نموذج المؤشرات الموزونة">Customer Risk Scorecard — Weighted KPI Model</div>
         <p style="font-size:.85rem;color:var(--mid);margin-bottom:1rem;line-height:1.7;text-align:justify"
@@ -462,7 +460,6 @@
             </table>
           </div>
         </div>
-
         <div class="result-strip">
           <div class="result-item"><div class="big">3h → 5m</div><p data-en="Weekly reporting cycle reduced" data-ar="تقليص دورة إعداد التقارير الأسبوعية">Weekly reporting cycle reduced</p></div>
           <div class="result-item"><div class="big">4</div><p data-en="ERP tables joined without a shared key" data-ar="جداول ERP مدمجة بلا مفتاح مشترك">ERP tables joined without a shared key</p></div>
@@ -474,7 +471,6 @@
     </div>
   </div>
 </section>
-
 <!-- CONTACT -->
 <section id="contact">
   <div class="container">
@@ -495,30 +491,24 @@
     </div>
   </div>
 </section>
-
 <footer>© 2026 Ali Alramadan · Business &amp; Data Analyst · MBA</footer>
-
 <script>
 function setLang(lang) {
   const html = document.documentElement;
   html.setAttribute('lang', lang);
   html.setAttribute('dir', lang === 'ar' ? 'rtl' : 'ltr');
-
   // Toggle button states
   document.getElementById('btn-en').classList.toggle('active', lang === 'en');
   document.getElementById('btn-ar').classList.toggle('active', lang === 'ar');
-
   // Swap all translatable content
   document.querySelectorAll('[data-' + lang + ']').forEach(el => {
     const val = el.getAttribute('data-' + lang);
     // Use innerHTML to support <strong>, <em> tags in translations
     el.innerHTML = val;
   });
-
   // Persist choice
   localStorage.setItem('lang', lang);
 }
-
 // On load, restore last language
 (function() {
   const saved = localStorage.getItem('lang') || 'en';
@@ -527,3 +517,7 @@ function setLang(lang) {
 </script>
 </body>
 </html>
+
+
+
+here is the full codes
